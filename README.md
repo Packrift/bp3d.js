@@ -40,6 +40,10 @@ console.log(packer.items);
 console.log(packer.unfitItems)
 ```
 
+## Ecommerce carton fixture
+
+The test suite includes a small ecommerce cartonization fixture using static carton and demo order dimensions from the [Packrift cartonization solver fixtures](https://packrift.github.io/packaging-optimization-benchmark-corpus/cartonization-solver-fixtures.html). It is intended as deterministic parser and packing smoke-test data, not as a claim of optimal packing results.
+
 ## License
 
 MIT

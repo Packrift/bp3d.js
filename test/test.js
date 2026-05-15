@@ -73,6 +73,34 @@ const testDatas = [
       return packer.bins[0].items.length === 7
         && packer.unfitItems.length === 0;
     }
+  },
+  {
+    name: 'Packrift ecommerce carton fixture packs all demo order items.',
+    bins: [
+      new Bin('Packrift 10x6x6 carton', 10, 6, 6, 65),
+      new Bin('Packrift 16x8x4 carton', 16, 8, 4, 65),
+      new Bin('Packrift 20x14x6 carton', 20, 14, 6, 65),
+      new Bin('Packrift 24x10x8 carton', 24, 10, 8, 65),
+      new Bin('Packrift 40x20x20 carton', 40, 20, 20, 65),
+    ],
+    items: [
+      new Item('demo-small-item', 7.5, 4.5, 3.5, 1),
+      new Item('demo-flat-item-1', 15, 7, 2.5, 2),
+      new Item('demo-flat-item-2', 15, 7, 2.5, 2),
+      new Item('demo-long-item', 21, 8.5, 5, 3),
+      new Item('demo-bulk-item-1', 18, 12, 5.5, 4),
+      new Item('demo-bulk-item-2', 18, 12, 5.5, 4),
+      new Item('demo-bulk-item-3', 18, 12, 5.5, 4),
+      new Item('demo-bulk-item-4', 18, 12, 5.5, 4),
+    ],
+    expectation: function (packer) {
+      return packer.bins[0].items.length === 1
+        && packer.bins[1].items.length === 1
+        && packer.bins[2].items.length === 1
+        && packer.bins[3].items.length === 1
+        && packer.bins[4].items.length === 4
+        && packer.unfitItems.length === 0;
+    }
   }
 ];
 
